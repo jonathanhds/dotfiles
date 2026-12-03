@@ -2,9 +2,13 @@
 # History
 # =========================================================
 
-HISTFILE="~/.local/state/zsh/history"
-HISTSIZE=100000
-SAVEHIST=100000
+export HISTFILE="~/.zsh_history"
+export HISTSIZE=100000
+export SAVEHIST=100000
+setopt EXTENDED_HISTORY        # Save history with timestamps.
+setopt HIST_IGNORE_ALL_DUPS    # Never add duplicate entries.
+setopt HIST_IGNORE_SPACE       # Ignore commands that start with a space.
+setopt HIST_REDUCE_BLANKS      # Remove unnecessary blank lines.
 
 # =========================================================
 # Shell behaviour
